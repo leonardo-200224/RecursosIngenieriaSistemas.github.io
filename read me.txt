@@ -1,0 +1,31 @@
+
+- archivo Config/ env.php
+  - INFORMACION BASE DE DATOS Y URL DEL PROYECTO
+
+- ARCHIVO Config/ GRUSB.sql
+  - contiene el codigo SQL la base de datos, solo debe ser importada.
+  - crea una base de datos llamada "grusb" e importa el archivo.
+  - en caso de cambiar el nombre, especificalo en el archivo env.php
+CREAR UN LOCALHOST EN EL PC:
+ 1. ABRE BLOG DE NOTAS COMO ADMIN Y ACCEDE A LA SIGUIENTE RUTA
+    C:\Windows\System32\drivers\etc
+
+ 2. ABRE EL ARCHIVO LLAMADO: host.
+
+ 3. añade 127.0.0.1 GuiaRecursosSimonBolivar.test
+    ESTE SERÁ LA DIRECCION DEL PROYECTO, DEBE SER .test PARA EVITAR CONFLICTOS EN EL NAVEGADOR.
+
+WAMPSERVER:
+  1. ACCEDE A LA SIGUIENTE CARPETA 
+    C:\wamp64\bin\apache\apache2.4.51\conf\extra
+  
+  2. ABRE EL ARCHIVO httpd-vhosts.conf
+
+  3. AÑADE AL FINAL EL SIGUIENTE CODIGO:
+      <VirtualHost *:80>
+        DocumentRoot "C:/wamp64/www/GuiaRecursosSimonBolivar/public"
+        ServerName GuiaRecursosSimonBolivar.test
+      </VirtualHost>
+
+      CON ESTO ESPECIFICAMOS a WAMPSERVER QUE CADA VEZ QUE ESCRIBAMOS "GuiaRecursosSimonBolivar.test", APUNTE AL DIRECTORIO "C:/wamp64/www/GuiaRecursosSimonBolivar/public"
+  

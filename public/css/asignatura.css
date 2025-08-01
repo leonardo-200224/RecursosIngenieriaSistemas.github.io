@@ -1,0 +1,123 @@
+.container {
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+.index-sidebar {
+    position: fixed;
+    top: 80px;
+    left: 20px;
+    width: 250px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.index-sidebar a {
+    display: block;
+    margin-bottom: 10px;
+    color: #137e05;
+    text-decoration: none;
+}
+
+.index-sidebar a:hover {
+    text-decoration: underline;
+}
+
+.content-section {
+    margin-left: 300px;
+    padding: 20px;
+    background-color: #e9ecef;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #03771c;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+}
+
+.footer {
+    background-color: #343a40;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+a.enlace-boton {
+    text-decoration: none;
+    color: white;
+    background-color: #07690b;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s, transform 0.3s;
+    margin-right: 20px;
+}
+
+a.enlace-boton:hover {
+    background-color: #1c6d04;
+    transform: scale(1.05);
+}
+
+a.instrucciones {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+.search-container {
+    margin: 20px 0;
+    text-align: right;
+}
+
+.search-container input {
+    width: 870px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+ul li {
+    margin-bottom: 20px;
+}
+
+.carousel-item {
+    text-align: left;
+}
+
+.carousel-item img {
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+    margin-right: 15px;
+    float: left;
+}
+
+.carousel-caption {
+    color: black;
+    margin-left: 100px;
+    margin-top: -50px;
+}
+
+.carousel-inner {
+    margin-left: 80px;
+}
